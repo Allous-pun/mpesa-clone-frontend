@@ -1,0 +1,60 @@
+.command-input-form {
+  padding: 15px;
+  background-color: #2d2d2d;
+  border-top: 1px solid #444;
+}
+
+.input-container {
+  display: flex;
+  align-items: center;
+  background-color: #1e1e1e;
+  border-radius: 4px;
+  padding: 8px 12px;
+  border: 1px solid #444;
+}
+
+.command-prompt {
+  color: #4caf50;
+  font-weight: bold;
+  margin-right: 10px;
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+}
+
+.command-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: white;
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  outline: none;
+  padding: 5px 0;
+}
+
+.command-input::placeholder {
+  color: #666;
+}
+
+.submit-button {
+  background-color: #0c7d47;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  padding: 5px 15px;
+  cursor: pointer;
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+.submit-button:hover {
+  background-color: #0a5c36;
+}
+
+.input-hints {
+  margin-top: 5px;
+  text-align: center;
+  color: #888;
+  font-size: 11px;
+}

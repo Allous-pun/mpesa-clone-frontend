@@ -1,0 +1,116 @@
+.output-display {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  background-color: #252525;
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  line-height: 1.5;
+  min-height: 0; /* Important for flex scrolling */
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.empty-output {
+  text-align: center;
+  color: #888;
+  padding: 50px 20px;
+}
+
+.empty-output p {
+  margin: 10px 0;
+}
+
+.output-line {
+  margin-bottom: 10px;
+  padding: 5px 0;
+  border-bottom: 1px solid #333;
+  word-break: break-word;
+}
+
+.output-timestamp {
+  color: #888;
+  margin-right: 15px;
+  font-size: 12px;
+  min-width: 80px;
+  display: inline-block;
+  vertical-align: top;
+  white-space: nowrap;
+}
+
+.output-content {
+  color: #f0f0f0;
+  display: inline-block;
+  max-width: calc(100% - 100px);
+  vertical-align: top;
+  word-break: break-word;
+}
+
+.output-line.success .output-content {
+  color: #4caf50;
+}
+
+.output-line.error .output-content {
+  color: #f44336;
+}
+
+.output-line.info .output-content {
+  color: #64b5f6;
+}
+
+.output-line.system .output-content {
+  color: #ff9800;
+}
+
+.output-line.command .output-content {
+  color: #9c27b0;
+}
+
+.output-line.header .output-content {
+  color: #ffeb3b;
+  font-weight: bold;
+}
+
+/* Scrollbar styling */
+.output-display::-webkit-scrollbar {
+  width: 12px;
+}
+
+.output-display::-webkit-scrollbar-track {
+  background: #1e1e1e;
+  border-radius: 6px;
+}
+
+.output-display::-webkit-scrollbar-thumb {
+  background: #0c7d47;
+  border-radius: 6px;
+  border: 3px solid #1e1e1e;
+}
+
+.output-display::-webkit-scrollbar-thumb:hover {
+  background: #0a5c36;
+}
+
+/* For Firefox */
+.output-display {
+  scrollbar-width: thin;
+  scrollbar-color: #0c7d47 #1e1e1e;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .output-display {
+    padding: 15px;
+    font-size: 13px;
+  }
+  
+  .output-timestamp {
+    min-width: 60px;
+    font-size: 11px;
+    margin-right: 10px;
+  }
+  
+  .output-content {
+    max-width: calc(100% - 70px);
+  }
+}

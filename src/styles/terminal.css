@@ -1,0 +1,131 @@
+.terminal-container {
+  background-color: #1e1e1e;
+  color: #f0f0f0;
+  font-family: 'Courier New', monospace;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  border-radius: 5px;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+.terminal-header {
+  background-color: #0a5c36;
+  padding: 10px 20px;
+  border-bottom: 2px solid #0c7d47;
+}
+
+.terminal-header h2 {
+  margin: 0;
+  font-size: 18px;
+  color: white;
+}
+
+.user-info {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 5px;
+  font-size: 14px;
+  color: #a0e6c0;
+}
+
+.terminal-output {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  background-color: #252525;
+}
+
+.output-line {
+  margin-bottom: 8px;
+  line-height: 1.4;
+  font-size: 14px;
+}
+
+.output-line .timestamp {
+  color: #888;
+  margin-right: 10px;
+  font-size: 12px;
+}
+
+.output-line.success {
+  color: #4caf50;
+}
+
+.output-line.error {
+  color: #f44336;
+}
+
+.output-line.info {
+  color: #64b5f6;
+}
+
+.output-line.system {
+  color: #ff9800;
+}
+
+.output-line.command {
+  color: #9c27b0;
+}
+
+.output-line.header {
+  color: #ffeb3b;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.terminal-input {
+  padding: 15px 20px;
+  background-color: #2d2d2d;
+  border-top: 1px solid #444;
+  display: flex;
+  align-items: center;
+}
+
+.prompt {
+  color: #4caf50;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.terminal-input input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: white;
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  outline: none;
+}
+
+.terminal-input input::placeholder {
+  color: #888;
+}
+
+.terminal-footer {
+  padding: 8px 20px;
+  background-color: #1a1a1a;
+  border-top: 1px solid #333;
+  font-size: 12px;
+  color: #888;
+  text-align: center;
+}
+
+/* Scrollbar styling */
+.terminal-output::-webkit-scrollbar {
+  width: 8px;
+}
+
+.terminal-output::-webkit-scrollbar-track {
+  background: #1e1e1e;
+}
+
+.terminal-output::-webkit-scrollbar-thumb {
+  background: #0c7d47;
+  border-radius: 4px;
+}
+
+.terminal-output::-webkit-scrollbar-thumb:hover {
+  background: #0a5c36;
+}

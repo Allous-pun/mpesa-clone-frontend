@@ -1,0 +1,53 @@
+.command-history {
+  background-color: #2d2d2d;
+  border-left: 1px solid #444;
+  padding: 15px;
+  width: 300px;
+  overflow-y: auto;
+}
+
+.command-history h3 {
+  color: #4caf50;
+  margin-bottom: 15px;
+  font-size: 16px;
+  border-bottom: 1px solid #444;
+  padding-bottom: 8px;
+}
+
+.history-list {
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.history-item {
+  padding: 8px 10px;
+  margin-bottom: 5px;
+  background-color: #3d3d3d;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  color: #f0f0f0;
+}
+
+.history-item:hover {
+  background-color: #4a4a4a;
+}
+
+.history-index {
+  color: #888;
+  margin-right: 8px;
+  font-size: 12px;
+}
+
+.history-command {
+  color: #64b5f6;
+}
+
+.empty-history {
+  color: #888;
+  text-align: center;
+  font-style: italic;
+  padding: 20px;
+}
