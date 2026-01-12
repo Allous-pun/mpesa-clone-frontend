@@ -243,7 +243,7 @@ const Login = ({ onLogin }) => {
         )}
 
         <div className="login-footer">
-          <p>Backend API: https://mpesa-clone-backend.onrender.com</p>
+      
           <p>Type "help" in terminal for available commands</p>
         </div>
       </div>
